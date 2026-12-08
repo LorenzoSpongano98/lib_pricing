@@ -1,0 +1,3 @@
+add_executable(lib_pricing_bench bench_main.cpp)
+target_link_libraries(lib_pricing_bench PRIVATE lib_pricing::lib_pricing benchmark::benchmark_main)
+lib_pricing_configure_target(lib_pricing_bench)
